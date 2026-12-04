@@ -1,3 +1,6 @@
+<img width="1692" height="817" alt="image" src="https://github.com/user-attachments/assets/67de6575-aa1a-48de-903c-2b733451b10d" />
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -28,7 +31,6 @@ To learn more about Next.js, take a look at the following resources:
 - [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-<img width="1692" height="817" alt="image" src="https://github.com/user-attachments/assets/67de6575-aa1a-48de-903c-2b733451b10d" />
 
 ## Deploy on Vercel
 
